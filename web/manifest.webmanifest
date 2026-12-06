@@ -1,0 +1,15 @@
+{
+  "name": "AMBER – AI Procurement Assistant",
+  "short_name": "AMBER",
+  "description": "Bid leveling, specification compliance and evidence-backed procurement recommendations.",
+  "start_url": "/#/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fb",
+  "theme_color": "#14213d",
+  "icons": [
+    {"src": "/static/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "/static/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

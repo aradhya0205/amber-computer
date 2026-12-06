@@ -1,0 +1,4 @@
+Ref,Requirement,Value,Unit,Priority
+BW-1,Rated current,>= 2500,A,High
+BW-2,Enclosure protection,IP54,,High
+BW-3,Listing,UL 857,,High

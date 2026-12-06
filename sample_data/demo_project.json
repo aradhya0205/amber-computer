@@ -1,0 +1,46 @@
+{
+  "name": "DEMO \u2013 Data Hall 2 UPS Procurement",
+  "description": "DEMONSTRATION PROJECT with fictional suppliers. Four 500 kVA UPS systems with lithium-ion battery cabinets for Data Hall 2, installed and commissioned.",
+  "base_currency": "USD",
+  "fx_rates": {
+    "EUR": 1.08
+  },
+  "fx_note": "Illustrative demo rate entered by user \u2013 not live market data",
+  "include_tax": true,
+  "requires_installation": true,
+  "required_delivery_date": "2027-03-31",
+  "required_items": [
+    {
+      "name": "500 kVA UPS system",
+      "quantity": 4,
+      "unit": "EA"
+    },
+    {
+      "name": "Lithium-ion battery cabinet",
+      "quantity": 4,
+      "unit": "EA"
+    }
+  ],
+  "documents": [
+    {
+      "file": "DEMO_Spec_TS-DH2-UPS.pdf",
+      "role": "specification"
+    },
+    {
+      "file": "DEMO_Quote_A_Northwind.pdf",
+      "role": "quote"
+    },
+    {
+      "file": "DEMO_Quote_B_Bluegate.xlsx",
+      "role": "quote"
+    },
+    {
+      "file": "DEMO_Quote_C_Cobalt.pdf",
+      "role": "quote"
+    },
+    {
+      "file": "DEMO_Quote_D_DeltaRidge.docx",
+      "role": "quote"
+    }
+  ]
+}

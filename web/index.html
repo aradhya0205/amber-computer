@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14213d">
+  <meta name="description" content="AMBER – AI Procurement Assistant: bid leveling, specification compliance and evidence-backed recommendations.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="AMBER">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/static/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/static/icons/icon-192.png">
+  <link rel="stylesheet" href="/static/styles.css">
+  <title>AMBER – AI Procurement Assistant</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a class="brand" href="#/dashboard" aria-label="AMBER home">
+      <span class="logo" aria-hidden="true">A</span>
+      <span class="brand-text"><strong>AMBER</strong><small>AI Procurement Assistant</small></span>
+    </a>
+    <span class="mode-pill" id="modePill" title="Agent mode">…</span>
+  </header>
+
+  <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+    <a href="#/dashboard" data-nav="dashboard"><span aria-hidden="true">▦</span>Dashboard</a>
+    <a href="#/new" data-nav="new"><span aria-hidden="true">＋</span>New Procurement</a>
+    <a href="#/comparison" data-nav="comparison"><span aria-hidden="true">⇄</span>Supplier Comparison</a>
+    <a href="#/agents" data-nav="agents"><span aria-hidden="true">◎</span>AI Agent Results</a>
+    <a href="#/reports" data-nav="reports"><span aria-hidden="true">⤓</span>Reports</a>
+    <a href="#/history" data-nav="history"><span aria-hidden="true">↺</span>History</a>
+    <a href="#/settings" data-nav="settings"><span aria-hidden="true">⚙</span>Settings</a>
+    <div class="sidebar-foot" id="sidebarFoot"></div>
+  </nav>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main id="main" tabindex="-1">
+    <div class="loading-page" role="status">Loading…</div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Quick navigation">
+    <a href="#/dashboard" data-nav="dashboard"><span aria-hidden="true">▦</span>Home</a>
+    <a href="#/new" data-nav="new"><span aria-hidden="true">＋</span>New</a>
+    <a href="#/comparison" data-nav="comparison"><span aria-hidden="true">⇄</span>Compare</a>
+    <a href="#/agents" data-nav="agents"><span aria-hidden="true">◎</span>Agents</a>
+    <a href="#/reports" data-nav="reports"><span aria-hidden="true">⤓</span>Reports</a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="modal" class="modal" aria-labelledby="modalTitle">
+    <div class="modal-head"><h2 id="modalTitle"></h2><button class="icon-btn" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+{
+  "H4": {
+    "project": {
+      "name": "HOLDOUT V2 H4 \u2013 Chillers",
+      "base_currency": "USD",
+      "fx_rates": {
+        "INR": 0.012
+      },
+      "include_tax": true,
+      "requires_installation": false,
+      "required_items": [
+        {
+          "name": "Water-cooled chiller",
+          "quantity": 2,
+          "unit": "EA"
+        }
+      ]
+    },
+    "documents": [
+      {
+        "file": "H4_Spec_Chillers.txt",
+        "role": "specification"
+      },
+      {
+        "file": "H4_Quote_Kestrel.pdf",
+        "role": "quote"
+      },
+      {
+        "file": "H4_Quote_Larkspur.xlsx",
+        "role": "quote"
+      },
+      {
+        "file": "H4_Quote_Moraine.txt",
+        "role": "quote"
+      }
+    ],
+    "expected": {
+      "requirements": {
+        "SPEC-01": true,
+        "SPEC-02": true,
+        "SPEC-03": false,
+        "SPEC-04": true,
+        "SPEC-05": true
+      },
+      "suppliers": {
+        "Kestrel": {
+          "currency": "INR",
+          "incoterm": "EXW",
+          "line_items": 1,
+          "freight": "missing",
+          "comparable_total": null,
+          "complete": false,
+          "compliance": {
+            "SPEC-01": "COMPLIANT",
+            "SPEC-02": "COMPLIANT",
+            "SPEC-03": "COMPLIANT",
+            "SPEC-04": "COMPLIANT",
+            "SPEC-05": "COMPLIANT"
+          },
+          "decision": "PROVISIONAL \u2013 ADDITIONAL INFORMATION REQUIRED"
+        },
+        "Larkspur": {
+          "currency": "USD",
+          "incoterm": "DAP",
+          "line_items": 1,
+          "freight": "included",
+          "comparable_total": 1820000,
+          "complete": true,
+          "compliance": {
+            "SPEC-01": "COMPLIANT",
+            "SPEC-02": "COMPLIANT",
+            "SPEC-03": "COMPLIANT",
+            "SPEC-04": "NON_COMPLIANT",
+            "SPEC-05": "COMPLIANT"
+          },
+          "decision": "BLOCKED \u2013 TECHNICAL NON-COMPLIANCE"
+        },
+        "Moraine": {
+          "currency": "USD",
+          "incoterm": "DDP",
+          "line_items": 1,
+          "freight": "included",
+          "comparable_total": 1910000,
+          "complete": true,
+          "compliance": {
+            "SPEC-01": "COMPLIANT",
+            "SPEC-02": "UNKNOWN",
+            "SPEC-03": "COMPLIANT",
+            "SPEC-04": "COMPLIANT",
+            "SPEC-05": "COMPLIANT"
+          },
+          "decision": "MANUAL REVIEW REQUIRED"
+        }
+      },
+      "outcome": [
+        "PROVISIONAL \u2013 ADDITIONAL INFORMATION REQUIRED",
+        "MANUAL REVIEW REQUIRED"
+      ]
+    }
+  },
+  "H5": {
+    "project": {
+      "name": "HOLDOUT V2 H5 \u2013 Busway",
+      "base_currency": "USD",
+      "fx_rates": {},
+      "include_tax": true,
+      "requires_installation": false,
+      "required_items": [
+        {
+          "name": "Busway system",
+          "quantity": 1,
+          "unit": "LOT"
+        }
+      ]
+    },
+    "documents": [
+      {
+        "file": "H5_Spec_Busway.csv",
+        "role": "specification"
+      },
+      {
+        "file": "H5_Quote_Northgate.docx",
+        "role": "quote"
+      },
+      {
+        "file": "H5_Quote_Osprey.pdf",
+        "role": "quote"
+      }
+    ],
+    "expected": {
+      "requirements": {
+        "BW-1": true,
+        "BW-2": true,
+        "BW-3": true
+      },
+      "suppliers": {
+        "Northgate": {
+          "currency": "USD",
+          "incoterm": "CIP",
+          "line_items": 1,
+          "freight": "included",
+          "comparable_total": 131250,
+          "complete": true,
+          "compliance": {
+            "BW-1": "COMPLIANT",
+            "BW-2": "COMPLIANT",
+            "BW-3": "COMPLIANT"
+          },
+          "decision": "QUALIFIED"
+        },
+        "Osprey": {
+          "currency": "USD",
+          "incoterm": "DDP",
+          "line_items": 1,
+          "freight": "included",
+          "comparable_total": 98000,
+          "complete": true,
+          "compliance": {
+            "BW-1": "NON_COMPLIANT",
+            "BW-2": "COMPLIANT",
+            "BW-3": "COMPLIANT"
+          },
+          "decision": "BLOCKED \u2013 TECHNICAL NON-COMPLIANCE"
+        }
+      },
+      "outcome": [
+        "RECOMMENDED"
+      ]
+    }
+  }
+}

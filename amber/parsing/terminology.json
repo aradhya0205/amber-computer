@@ -1,0 +1,36 @@
+{
+  "_comment": "Configurable terminology used to match requirement parameters to supplier wording. Extend freely; keys are canonical parameter ids. 'aliases' are ordered most-specific first. 'dimension' restricts which units can satisfy the parameter.",
+  "parameters": {
+    "rated_capacity": {"label": "Rated capacity", "aliases": ["rated capacity", "rated output", "output rating", "kva rating", "power rating", "nominal power", "rated power", "output power", "unit rating", "capacity", "rating", "frame size"], "dimension": ["apparent_power", "power"]},
+    "cooling_capacity": {"label": "Cooling capacity", "aliases": ["net sensible cooling capacity", "net sensible capacity", "sensible cooling capacity", "total cooling capacity", "cooling capacity", "sensible capacity", "cooling duty", "nominal cooling"], "dimension": ["power"]},
+    "efficiency": {"label": "Efficiency", "aliases": ["double conversion efficiency", "online efficiency", "online mode efficiency", "ac-ac efficiency", "efficiency", "eff."], "dimension": ["percent"]},
+    "battery_runtime": {"label": "Battery runtime", "aliases": ["battery runtime", "battery run time", "battery autonomy", "battery backup time", "backup time", "autonomy", "runtime", "run time", "run-time", "battery back-up", "battery backup"], "dimension": ["time"]},
+    "input_voltage": {"label": "Input voltage", "aliases": ["input voltage", "rectifier input", "supply voltage", "input", "mains voltage", "incoming voltage"], "dimension": ["voltage"]},
+    "output_voltage": {"label": "Output voltage", "aliases": ["output voltage", "inverter output", "output"], "dimension": ["voltage"]},
+    "rated_voltage": {"label": "Rated voltage", "aliases": ["rated voltage", "system voltage", "nominal voltage", "operating voltage", "voltage"], "dimension": ["voltage"]},
+    "rated_current": {"label": "Rated current", "aliases": ["rated current", "main bus rating", "bus rating", "busbar rating", "ampacity", "continuous current", "main breaker", "current rating", "frame"], "dimension": ["current"]},
+    "short_circuit_rating": {"label": "Short-circuit rating", "aliases": ["short circuit current rating", "short-circuit current rating", "sccr", "short circuit rating", "short-circuit rating", "withstand rating", "interrupting rating", "kaic", "aic"], "dimension": ["current"]},
+    "frequency": {"label": "Frequency", "aliases": ["frequency", "hz"], "dimension": ["frequency"]},
+    "noise": {"label": "Noise level", "aliases": ["noise level", "sound pressure level", "sound level", "acoustic noise", "noise"], "dimension": ["sound"]},
+    "airflow": {"label": "Airflow", "aliases": ["nominal airflow", "air flow", "airflow", "air volume"], "dimension": ["airflow"]},
+    "warranty": {"label": "Warranty", "aliases": ["warranty period", "standard warranty", "warranty"], "dimension": ["duration"]},
+    "lead_time": {"label": "Lead time", "aliases": ["lead time", "delivery time", "delivery period", "delivery"], "dimension": ["lead"]},
+    "operating_temperature": {"label": "Operating temperature", "aliases": ["operating temperature", "ambient temperature", "operating ambient"], "dimension": ["temp_c"]},
+    "weight": {"label": "Weight", "aliases": ["shipping weight", "weight", "mass"], "dimension": ["mass"]},
+    "battery_type": {"label": "Battery type", "aliases": ["battery type", "battery chemistry", "battery technology", "batteries"], "dimension": []},
+    "refrigerant": {"label": "Refrigerant", "aliases": ["refrigerant"], "dimension": []},
+    "enclosure": {"label": "Enclosure", "aliases": ["enclosure rating", "enclosure type", "enclosure", "nema rating", "ip rating"], "dimension": []}
+  },
+  "value_synonyms": {
+    "lithium-ion": ["lithium-ion", "lithium ion", "li-ion", "liion", "lfp", "lifepo4", "lithium iron phosphate"],
+    "vrla": ["vrla", "valve regulated lead acid", "valve-regulated lead-acid", "sealed lead acid", "agm"],
+    "3-phase": ["3-phase", "3 phase", "three phase", "three-phase", "3ph", "3φ", "3 ph"],
+    "r-410a": ["r-410a", "r410a", "r 410a"],
+    "r-32": ["r-32", "r32"],
+    "r-454b": ["r-454b", "r454b"],
+    "nema 1": ["nema 1", "nema type 1", "type 1"],
+    "nema 3r": ["nema 3r", "nema type 3r", "type 3r"]
+  },
+  "negation_words": ["not", "no", "non", "without", "n/a", "excluded", "does not", "is not", "isn't", "not available"],
+  "pending_words": ["pending", "in progress", "applied for", "application submitted", "expected", "under evaluation", "to be confirmed", "tbc", "tbd", "planned"]
+}

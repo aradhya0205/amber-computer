@@ -1,0 +1,14 @@
+HOLDOUT V2 TEST DATA - FICTIONAL
+Moraine Thermal LLC
+Proposal #: MT-5512   Date: November 17, 2026
+Currency: USD
+2 nos. water-cooled chillers 500 TR @ $955,000.00 each
+Terms: Delivered duty paid (DDP) site
+Taxes: included
+Payment terms: Net 30
+Lead time: 18 weeks
+Cooling capacity: 500 TR
+AHRI certification: in progress
+Refrigerant: R-1234ze
+Power supply: 415 V 3-phase
+Full-load efficiency: 0.59 kW/ton

@@ -1,0 +1,7 @@
+HOLDOUT V2 TEST DATA - FICTIONAL
+CHILLER PLANT – TECHNICAL REQUIREMENTS
+SPEC-01: Cooling capacity per chiller ≥ 500 TR [Mandatory]
+SPEC-02: Chillers shall be AHRI 550/590 certified [Mandatory]
+SPEC-03: Full-load efficiency should not exceed 0.60 kW/ton [Desirable]
+SPEC-04: Refrigerant shall be R-1234ze [Mandatory]
+SPEC-05: Power supply shall be 415 V, 3-phase [Mandatory]
